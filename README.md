@@ -1,274 +1,177 @@
-# Desenvolvimento de Aplicativo de Apoio ao Registro e à Localização de Crianças Desaparecidas
+<h1 align="center"> Support App for Missing Children Registration & Location (Prototype) </h1>
 
-## Integrantes do grupo
+<p align="center">
+  <strong>Academic Prototype</strong> of a mobile application designed to support the immediate search for missing children, featuring an interactive smartphone simulator built with HTML5, CSS3, and Vanilla JavaScript.
+</p>
 
-- **Caroline da Silva Grizante** — RA: 114105
-- **Emilly Emanuelly R. dos Santos** — RA: 114095
-- **Marcela Lovatto** — RA: 113626
+<p align="center">
+  <a href="README.pt-BR.md">🇧🇷 Read in Portuguese</a>
+</p>
 
-## Sobre o trabalho
+> ⚠️ **PROJECT STATUS: PROTOTYPE / ACADEMIC SIMULATION**  
+> This repository contains **exclusively a demonstrative front-end prototype**. All displayed data is **fictional**, there is no real backend or database, and **no real records should be created or shared** through this version.
 
-Protótipo de uma aplicação mobile voltada ao apoio na busca imediata por crianças desaparecidas. O projeto foi desenvolvido como uma simulação acadêmica de interface e fluxo de navegação para apresentação em sala de aula e publicação no GitHub.
+---
 
-> **Aviso:** este projeto é exclusivamente demonstrativo. Os dados apresentados são fictícios e nenhum registro real deve ser criado ou compartilhado por meio desta versão.
+## Team Members
 
-## Sobre o projeto
+- **Caroline da Silva Grizante** — ID: 114105
+- **Emilly Emanuelly R. dos Santos** — ID: 114095
+- **Marcela Lovatto** — ID: 113626
 
-A proposta do aplicativo é aproximar familiares, cidadãos colaboradores e instituições em uma rede de informação responsável. A interface prioriza a comunicação rápida de emergências, a validação por Boletim de Ocorrência e o encaminhamento de pistas aos canais oficiais.
+---
 
-O protótipo utiliza um simulador de smartphone centralizado na página, permitindo que o professor ou avaliador navegue pelas telas sem precisar instalar um aplicativo mobile.
+## About the Project
 
-## Objetivos
+This prototype proposes a mobile application that connects family members, collaborating citizens, and authorized institutions in a responsible information network. The interface prioritizes rapid emergency communication, validation via Police Report (*Boletim de Ocorrência*), and forwarding tips to official channels.
 
-- Demonstrar o fluxo de um aplicativo de busca imediata.
-- Organizar as informações de crianças desaparecidas em cards de fácil leitura.
-- Destacar os canais oficiais de emergência, como 190 e 181.
-- Mostrar a importância da validação por Boletim de Ocorrência.
-- Simular o uso de recursos nativos, como GPS, câmera e sensores.
-- Apresentar uma interface mobile com navegação simples e visual consistente.
+It uses a **centered smartphone simulator** on the page, allowing evaluators and recruiters to navigate through every screen directly in the browser without installing a mobile app.
 
-## Funcionalidades demonstradas
+---
 
-### 1. Home e emergência
+## Objectives
 
-A tela inicial apresenta:
+- Demonstrate the complete user flow of an immediate search application.
+- Organize missing children's information in easy-to-read cards.
+- Highlight official emergency channels, such as **190** (Police) and **181** (Anonymous Tip Line).
+- Emphasize the importance of validation through a Police Report (*B.O.*).
+- Simulate native device features such as GPS, camera, and sensors.
+- Present a mobile-first interface with simple navigation and consistent visual design.
 
-- Alerta de emergência com orientação para não esperar 24 horas.
-- Acesso rápido para ligação ao 190.
-- Acesso ao canal de pistas 181.
-- Atalho para registrar um novo caso.
-- Atalho para buscar crianças desaparecidas.
-- Lista de alertas ativos da região.
+---
 
-### 2. Login e autenticação
+## Demonstrated Features
 
-A tela de autenticação simula:
+### 1. Home & Emergency
+- Emergency alert advising users not to wait 24 hours.
+- Quick access button to call **190**.
+- Quick access to the **181** tip line.
+- Shortcut to register a new case.
+- Shortcut to search missing children.
+- List of active alerts in the region.
 
-- Entrada por e-mail ou CPF.
-- Campo de senha.
-- Opção para lembrar o dispositivo.
-- Aceite dos termos de uso e política de privacidade.
-- Acesso à tela de criação de conta.
+### 2. Login & Authentication *(Simulated)*
+- Login via email or CPF (Tax ID).
+- Password field.
+- "Remember this device" option.
+- Terms of use and privacy policy acceptance.
+- Link to account creation screen.
 
-### 3. Criação de conta
+### 3. Account Creation *(Simulated)*
+- Full name, CPF, phone number, and terms acceptance.
+- Platform role selection:
+  - Family Member
+  - Collaborating Citizen
+  - Institutional Representative
 
-A tela de cadastro apresenta campos para:
+### 4. Missing Person Registration
+Divided into didactic steps:
+- Child's basic details and age.
+- Last seen location.
+- Physical characteristics and clothing worn.
+- Police Report (*B.O.*) number and responsible police station.
+- Simulated GPS pinning and photo upload.
+- Image usage authorization.
 
-- Nome completo.
-- CPF.
-- Telefone.
-- Tipo de vínculo com a plataforma.
-- Aceite dos termos de uso.
+### 5. Case List
+Search simulated cases by name, city, neighborhood, or Police Report number. Each card shows:
+- Child's initials, name, and age.
+- City, neighborhood, and time/date of disappearance.
+- Validated Police Report indicator.
+- Link to full case details.
 
-Os tipos de vínculo disponíveis são:
+### 6. Case Details
+Opens a panel displaying:
+- Name, age, approximate location, and date of disappearance.
+- Police Report number and reported characteristics.
+- Last known location.
+- Button to submit a tip and button to call the **181** tip line.
 
-- Familiar.
-- Cidadão colaborador.
-- Representante institucional.
+### 7. User Profile *(Simulated)*
+- User info, email, phone number, and number of registered reports.
+- Simulated permissions for location, camera, and notifications.
+- Logout option.
 
-### 4. Registro de desaparecimento
+### 8. Sensor Lab *(Simulated)*
+- Accelerometer simulation with X, Y, and Z axes.
+- Real-time updating values generated via JavaScript.
+- Live motion chart rendered on HTML Canvas.
+- Pause/resume button and didactic explanation about sensors.
 
-A tela de cadastro de caso foi dividida em etapas didáticas:
+---
 
-- Dados básicos da criança.
-- Idade.
-- Último local visto.
-- Características físicas e roupas usadas.
-- Número do Boletim de Ocorrência.
-- Delegacia responsável.
-- Simulação de marcação por GPS.
-- Simulação de adição de foto.
-- Autorização de uso da imagem.
+## Visual Interface
 
-### 5. Lista de casos
+- Centered smartphone frame with a simulated Dynamic Island.
+- Dark navy-blue theme with **red** emergency accents and light beige pearlescent elements.
+- Glassmorphism cards and mobile-inspired bottom navigation bar.
+- Dark/light theme toggle and responsive layout.
 
-A tela de busca permite consultar casos simulados por:
+---
 
-- Nome.
-- Cidade.
-- Bairro.
-- Número do Boletim de Ocorrência.
+## 🛠️ Technologies Used
 
-Cada registro apresenta:
+- **Markup & Styling:** HTML5, CSS3 (Grid & Flexbox)
+- **Logic:** Vanilla JavaScript (ES6+)
+- **Graphics:** HTML Canvas (for the sensor chart)
+- **Typography:** Google Fonts
+- **Version Control:** Git & GitHub
 
-- Iniciais da criança.
-- Nome e idade.
-- Cidade e bairro.
-- Horário ou data do desaparecimento.
-- Indicador de B.O. validado.
-- Detalhes completos do caso.
+> *No frameworks or servers (React, Vue, Angular, Node.js, or database) are required to run this prototype.*
 
-### 6. Detalhes do caso
+---
 
-Ao selecionar um caso, é aberto um painel com:
-
-- Nome e idade.
-- Local aproximado.
-- Data do desaparecimento.
-- Número do B.O.
-- Características informadas.
-- Última localização conhecida.
-- Botão para encaminhar uma pista.
-- Botão para ligar para o Disque-Denúncia 181.
-
-### 7. Perfil do usuário
-
-A tela de perfil apresenta uma simulação de:
-
-- Dados do usuário.
-- E-mail e telefone.
-- Quantidade de B.O.s cadastrados.
-- Permissão de localização.
-- Permissão de câmera.
-- Permissão de notificações.
-- Encerramento da sessão.
-
-### 8. Laboratório de sensores
-
-O laboratório simula recursos nativos do smartphone:
-
-- Acelerômetro.
-- Eixos X, Y e Z.
-- Valores atualizados em tempo real.
-- Gráfico de movimento.
-- Botão para pausar a leitura.
-- Explicação didática sobre os sensores.
-
-Os valores do laboratório são gerados pelo JavaScript e não representam uma leitura real do hardware do computador.
-
-## Interface visual
-
-A identidade visual foi inspirada em uma interface mobile moderna, com:
-
-- Simulador de celular centralizado.
-- Moldura de smartphone.
-- Dynamic Island simulada.
-- Tema escuro em azul-marinho.
-- Cor vermelha para situações de emergência.
-- Elementos perolados em bege claro.
-- Cards com efeito glassmorphism.
-- Navegação inferior inspirada em aplicativos mobile.
-- Alternância entre tema escuro e tema claro.
-- Layout responsivo para telas menores.
-
-## Tecnologias utilizadas
-
-- HTML5.
-- CSS3.
-- JavaScript puro.
-- CSS Grid e Flexbox.
-- HTML Canvas para o gráfico dos sensores.
-- Google Fonts para tipografia.
-- Design responsivo.
-- Git e GitHub para versionamento.
-
-Não é necessário utilizar React, Vue, Angular, Node.js ou banco de dados para executar esta versão do protótipo.
-
-## Estrutura do projeto
+## 📁 Project Structure
 
 ```text
 criancas-desaparecidas/
 │
-├── index.html
-├── README.md
-├── LEIA-ME.txt
+├── index.html          # Main structure, smartphone simulator, screen selector & bottom nav
+├── README.md           # Documentation (English)
+├── README.pt-BR.md     # Documentation (Portuguese)
+├── LEIA-ME.txt         # Quick local instructions
 │
 ├── css/
-│   └── styles.css
+│   └── styles.css      # Styling, themes, glassmorphism, animations & responsiveness
 │
 └── js/
-    └── app.js
+    └── app.js          # Screen navigation, simulated auth/forms, filters, theme & sensor chart
 ```
 
-### `index.html`
+---
 
-Arquivo principal da aplicação. Contém:
+## Current Limitations (Prototype Scope)
 
-- Estrutura do simulador de celular.
-- Barra superior do projeto.
-- Seletor de telas.
-- Botões de controle.
-- Área onde o JavaScript renderiza cada tela.
-- Navegação inferior do aplicativo.
+Because this is a front-end interface prototype:
+- No database or real authentication.
+- Does not send reports to authorities or validate Police Reports against official systems.
+- Does not access real GPS, camera, or push notifications.
+- Sensor chart values are artificially generated by JavaScript.
+- Emergency links (190 and 181) depend on the user's device and browser.
 
-### `css/styles.css`
+---
 
-Arquivo responsável pelo visual da aplicação:
+## Future Improvements
 
-- Cores.
-- Tipografia.
-- Cards.
-- Botões.
-- Formulários.
-- Simulador de smartphone.
-- Tema claro e escuro.
-- Responsividade.
-- Animações.
+- Build an API and database to store cases securely.
+- Add role-based authentication and institutional dashboards.
+- Integrate real maps, camera/image upload, and native mobile sensors.
+- Implement encryption, audit logs, push notifications, and automated tests.
+- Enhance accessibility and screen reader support.
 
-### `js/app.js`
+---
 
-Arquivo responsável pela interação:
+## Security and Privacy Considerations
 
-- Troca de telas.
-- Navegação inferior.
-- Seletor de telas.
-- Login simulado.
-- Cadastro simulado.
-- Registro de caso.
-- Filtro de casos.
-- Abertura dos detalhes.
-- Mensagens de alerta.
-- Alternância de tema.
-- Gráfico de sensores.
+A production-ready application involving missing children must handle minors' personal data and images with extreme care. Before any real-world deployment, the following must be addressed:
+- Compliance with data protection laws (**LGPD / GDPR**).
+- Role-based access control, audit logs, and legal guardian consent.
+- End-to-end encryption and secure image storage.
+- Validation with competent authorities and protection against false reports.
+- Data retention/deletion policies and strict non-exposure of exact public locations.
 
-## Limitações atuais
+---
 
-Esta versão é um protótipo de interface. Portanto:
+## 📄 License
 
-- Não possui banco de dados.
-- Não realiza autenticação real.
-- Não envia registros para autoridades.
-- Não valida B.O.s em sistemas oficiais.
-- Não acessa o GPS real.
-- Não acessa a câmera real.
-- Não coleta dados pessoais.
-- Não possui notificações reais.
-- O gráfico de sensores utiliza valores simulados.
-- Os links 190 e 181 dependem do dispositivo e do navegador utilizados.
-
-## Possíveis melhorias futuras
-
-- Criar uma API para armazenar os casos.
-- Adicionar autenticação com níveis de acesso.
-- Integrar mapa real com localização aproximada.
-- Integrar câmera e upload de imagens.
-- Integrar sensores reais em uma aplicação mobile.
-- Criar painel para instituições autorizadas.
-- Adicionar histórico de alterações dos casos.
-- Implementar criptografia e controle de permissões.
-- Integrar notificações push.
-- Criar testes automatizados.
-- Adicionar suporte a leitores de tela e recursos avançados de acessibilidade.
-
-## Segurança e privacidade
-
-Uma aplicação real para desaparecimento de crianças deve tratar dados pessoais e imagens de menores com extremo cuidado. Antes de uma implementação real, seria necessário considerar:
-
-- Lei Geral de Proteção de Dados — LGPD.
-- Controle de acesso por perfil.
-- Registro de auditoria.
-- Consentimento dos responsáveis.
-- Criptografia dos dados.
-- Armazenamento seguro de imagens.
-- Validação com autoridades competentes.
-- Política de retenção e exclusão de dados.
-- Proteção contra trotes e denúncias falsas.
-- Não exposição de localização exata publicamente.
-
-## Autoria
-
-Projeto acadêmico desenvolvido para fins de estudo e apresentação na área de Engenharia da Computação.
-
-## Licença
-
-Este projeto pode ser utilizado para fins educacionais, apresentações e estudos. Caso o projeto seja utilizado como base para uma aplicação real, recomenda-se revisar completamente a arquitetura, a segurança, a privacidade e os requisitos legais antes da publicação.
+This project is open source and available under the [MIT License](LICENSE) for educational, study, and presentation purposes. If used as a foundation for a real-world application, a full review of architecture, security, privacy, and legal requirements is mandatory before deployment.
