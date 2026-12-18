@@ -1,4 +1,4 @@
-<h1 align="center"> Support App for Missing Children Registration & Location (Prototype) </h1>
+<h1 align="center"> Support App for Missing Children Registration and Location (Prototype) </h1>
 
 <p align="center">
   <strong>Academic Prototype</strong> of a mobile application designed to support the immediate search for missing children, featuring an interactive smartphone simulator built with HTML5, CSS3, and Vanilla JavaScript.
